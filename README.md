@@ -1,6 +1,6 @@
 # Real-Time CPU Scheduling on Embedded Platforms
 
-Five scheduling algorithms implemented twice: in Arduino C++ and in ARMv7 assembly. Course projects for Microprocessor and Assembly Language, Amirkabir University of Technology.
+Five scheduling algorithms implemented twice: in Arduino C++ and in ARMv7 assembly. Course projects for Microprocessor and Assembly Language.
 
 **Algorithms:** FCFS, SJF (non-preemptive), Priority (preemptive, lower number is higher priority), EDF, and Round Robin (quantum 2). Both versions record missed deadlines.
 
